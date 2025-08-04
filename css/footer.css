@@ -1,0 +1,27 @@
+.footercha{
+    display: flex;
+    justify-content: start;
+    gap: 50px;
+    align-items: center;
+    border: 2px solid #222222;
+    background-color: #222222;
+    height: 70px;
+}
+.xizmatlar{
+    display: flex;
+    gap: 50px;
+    margin-left: 500px;
+}
+.ansor{
+    margin-left: 200px;
+    width: 185;
+    height: 49.93564987182617;
+    opacity: 1;
+
+}
+.nuqta{
+    color: white;
+    &:hover{
+        color: red;
+    }
+}
